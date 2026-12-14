@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated runtime artifacts
+downloads/
+downloades/
+vector_db/
+*.wav
+
+# OS / IDE
+.DS_Store
+Thumbs.db
